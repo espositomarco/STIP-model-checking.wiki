@@ -17,4 +17,4 @@ Thus, at the maximum speed, a vehicle goes through a cell in 4 ticks (0.4 second
 
 We model a vehicle's speed as an integer **s** in the set {4, 5, 6, 7, 8, 9, 10, 14, 20, 40}
 
-To each vehicle is associated a real variable **t**. At each tick, if the vehicle travels at speed s, t is increased by 1/s. When t reaches or exceeds 1, the vehicle moves to the next cell and t is updated to t - 1.0.
+To each vehicle is associated a real variable **t**, which represents the progress made in travelling through the cell. At each tick, if the vehicle travels at speed s, t is increased by 1/s. When t reaches or exceeds 1, the vehicle moves to the next cell and t is updated to t - 1.0.
