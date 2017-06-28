@@ -22,3 +22,6 @@ To each vehicle is associated a real variable **t**, which represents the progre
 # Acceleration (and Deceleration)
 Each vehicle has an acceleration parameter **av** and a deceleration parameter **dv**.
 If the vehicle accelerates, its speed index s is increased by av, while if it decelerates, s is decreased by **dv**.
+
+# Distance from intersection
+Given two constants **d_enter** and **d_exit**, a vehicle that is approaching to an intersection has distance **d** (real) to it. At each step, d is decreased by 6/S[s] * 1/10. When d reaches 0, the vehicle has arrived to the intersection.
