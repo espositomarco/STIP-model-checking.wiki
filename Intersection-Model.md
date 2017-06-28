@@ -34,8 +34,8 @@ In general and when not trivial, we call **e** the first cell in the trajectory 
 ## Straight Crossings
 1. **W->E**: e, e+1, ... , e + (lanes -1)
 2. **E->W**: e, e-1, ... , e - (lanes -1)
-3. **N->S**: e, e + 1*lanes, e + 2*lanes, e + (lanes-1)*lanes
-4. **S->N**: e, e - 1*lanes, e - 2*lanes, e - (lanes-1)*lanes
+3. **N->S**: e, e +1*lanes, e +2*lanes, e + (lanes-1)*lanes
+4. **S->N**: e, e -1*lanes, e -2*lanes, e - (lanes-1)*lanes
 
 ## Right Turns (one-cell trajectories)
 1. **S->E**: cells-1
