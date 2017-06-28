@@ -46,4 +46,5 @@ In general and when not trivial, we call **e** the first cell in the trajectory 
 ## Left Turns
 1. **W->N**: cells/2, cells/2 + 1, ... , cells/2 + dlanes (=k), k - lanes, k- 2*lanes, ... , k - dlanes*lanes
 2. **S->W**: cells - dlanes (=e), e - 1*lanes, e - 2*lanes, e - (dlanes*lanes) (=k), k -1, k-2, k - dlanes
-3. 
+3. **E->S**: dlanes*lanes -1 (=e), e - 1, e - 2, e - dlanes (=k), k + 1*lanes, k + 2* lanes, k+dlanes*lanes
+4. **N->E**: dlanes - 1 (=e), e + 1*lanes, e + 2*lanes, ... , e + dlanes*lanes (=k), k+1, k+2, ... , k + dlanes
